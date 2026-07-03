@@ -6,7 +6,7 @@ from sklearn.preprocessing import StandardScaler
 # -----------------------------------
 # Load Dataset
 # -----------------------------------
-df = pd.read_excel("Banking_Lasso_Regression_Dataset.xlsx")
+df = pd.read_csv("Banking_Lasso_Regression_Dataset.csv")
 
 # Remove duplicate rows
 df.drop_duplicates(inplace=True)
